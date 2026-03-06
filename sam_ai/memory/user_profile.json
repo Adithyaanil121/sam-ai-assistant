@@ -1,0 +1,359 @@
+{
+    "mood_history": [
+        {
+            "timestamp": "2026-02-15 11:27:37",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:28:17",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:29:35",
+            "mood": "Anxious",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:31:06",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:32:49",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:35:07",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:37:05",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:38:03",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:39:19",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:40:50",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-15 11:42:38",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 06:46:45",
+            "mood": "Focus",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 06:52:10",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 06:56:16",
+            "mood": "Focus",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 09:53:42",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 10:02:54",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 10:06:37",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 10:08:34",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:45:58",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:46:34",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:50:02",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:51:04",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:52:54",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-16 12:53:55",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:46:47",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:47:33",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:48:25",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:49:40",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:50:36",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:51:23",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:52:25",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:53:34",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:55:03",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:56:50",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 14:59:09",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:35:51",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:36:52",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:38:03",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:38:49",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:39:27",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:48:38",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:49:07",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:49:48",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:50:36",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:50:59",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:52:11",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:53:59",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:54:23",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:55:18",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:55:38",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 15:59:44",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 16:00:16",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-21 16:00:51",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:36:23",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:36:51",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:38:16",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:38:39",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:43:54",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:44:22",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:46:02",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:46:58",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:49:45",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:51:05",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:51:59",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:52:47",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:53:41",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 15:54:49",
+            "mood": "Distressed",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 16:10:16",
+            "mood": "Positive",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-25 16:10:59",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-27 14:45:50",
+            "mood": "Neutral",
+            "note": ""
+        },
+        {
+            "timestamp": "2026-02-27 14:47:23",
+            "mood": "Neutral",
+            "note": ""
+        }
+    ]
+}

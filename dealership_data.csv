@@ -1,0 +1,13 @@
+budget_lakhs,family_size,usage_type,car_type
+6,2,0,Hatchback
+8,4,1,Sedan
+12,5,1,SUV
+15,5,1,SUV
+20,6,1,SUV
+10,3,0,Hatchback
+7,4,1,Sedan
+18,5,1,SUV
+,4,1,Sedan
+9,,0,Hatchback
+11,3,,Sedan
+14,5,1,

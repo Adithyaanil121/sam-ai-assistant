@@ -1,0 +1,26 @@
+# .gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+# Virtual env
+venv/
+.env
+# IDE
+.vscode/
+.idea/
+# OS files
+.DS_Store
+# Logs
+logs/
+# Build artifacts
+build/
+# Distribution
+dist/
+# Packages
+*.egg-info/
+# Jupyter
+.ipynb_checkpoints/
+# Gemini artifacts
+.gemini/

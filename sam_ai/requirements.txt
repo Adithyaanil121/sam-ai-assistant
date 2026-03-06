@@ -1,0 +1,13 @@
+SpeechRecognition
+pyttsx3
+ollama
+pillow
+psutil
+ddgs
+pyaudio
+langchain
+colorama
+keyboard
+openai-whisper
+pywin32
+rapidfuzz
